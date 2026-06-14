@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rayssa Canuto | 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#e5e2e3",
+                        "error": "#ffb4ab",
+                        "surface-container-lowest": "#0e0e0f",
+                        "surface-container-highest": "#353436",
+                        "on-tertiary-fixed": "#410004",
+                        "tertiary-fixed-dim": "#ffb3ae",
+                        "surface": "#131314",
+                        "primary-fixed": "#ffdad5",
+                        "tertiary-container": "#db3237",
+                        "surface-container": "#201f20",
+                        "outline-variant": "#5e3f3b",
+                        "surface-bright": "#3a393a",
+                        "error-container": "#93000a",
+                        "secondary-fixed": "#e6deff",
+                        "on-secondary-fixed": "#1d1639",
+                        "secondary-container": "#4b4469",
+                        "on-tertiary-fixed-variant": "#930014",
+                        "on-error": "#690005",
+                        "background": "#131314",
+                        "primary": "#ffb4aa",
+                        "on-primary-fixed": "#410001",
+                        "secondary": "#cac1ed",
+                        "on-primary-container": "#fffbff",
+                        "primary-container": "#e61919",
+                        "on-tertiary-container": "#fffcff",
+                        "on-background": "#e5e2e3",
+                        "tertiary": "#ffb3ae",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#ffb4aa",
+                        "surface-container-high": "#2a2a2b",
+                        "surface-variant": "#353436",
+                        "tertiary-fixed": "#ffdad7",
+                        "on-secondary-fixed-variant": "#484267",
+                        "on-secondary": "#322b4f",
+                        "inverse-on-surface": "#313031",
+                        "outline": "#ae8782",
+                        "surface-dim": "#131314",
+                        "on-primary": "#690003",
+                        "on-tertiary": "#68000b",
+                        "on-secondary-container": "#bcb3df",
+                        "inverse-surface": "#e5e2e3",
+                        "inverse-primary": "#c0000b",
+                        "surface-container-low": "#1c1b1c",
+                        "secondary-fixed-dim": "#cac1ed",
+                        "on-primary-fixed-variant": "#930006",
+                        "primary-fixed-dim": "#ffb4aa",
+                        "on-surface-variant": "#e8bcb6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "body-md": ["Space Grotesk"],
+                        "headline-lg": ["Anton"],
+                        "display-lg": ["Anton"],
+                        "body-lg": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Anton"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "150%", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "display-lg": ["84px", {"lineHeight": "90%", "letterSpacing": "-0.04em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "110%", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glow-red {
+            text-shadow: 0 0 10px rgba(230, 25, 25, 0.8), 0 0 20px rgba(230, 25, 25, 0.5);
+        }
+
+        .glitch-effect {
+            animation: glitch 1s infinite linear alternate-reverse;
+        }
+
+        @keyframes glitch {
+            0% { text-shadow: 2px 0 #ff2d2d, -2px 0 #00ffff; }
+            25% { text-shadow: -2px 0 #ff2d2d, 2px 0 #00ffff; }
+            50% { text-shadow: 2px -2px #ff2d2d, -2px 2px #00ffff; }
+            75% { text-shadow: -2px 2px #ff2d2d, 2px -2px #00ffff; }
+            100% { text-shadow: 2px 0 #ff2d2d, -2px 0 #00ffff; }
+        }
+
+        .flicker {
+            animation: flicker-anim 1.5s infinite;
+        }
+
+        @keyframes flicker-anim {
+            0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+            20%, 22%, 24%, 55% { opacity: 0; }
+        }
+
+        .rift-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #e61919, transparent);
+        }
+
+        .noise-overlay {
+            background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+            opacity: 0.1;
+            pointer-events: none;
+        }
+        
+        .countdown-pulse {
+            animation: pulse-grow 1s ease-in-out infinite;
+        }
+        
+        @keyframes pulse-grow {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        .bg-vignette {
+            box-shadow: inset 0 0 150px 20px rgba(0,0,0,0.9);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Atmospheric Overlay -->
+<div class="fixed inset-0 noise-overlay z-[100]"></div>
+<!-- Initial Overlay Trigger -->
+<div class="fixed inset-0 z-[200] bg-background flex items-center justify-center" id="entrance-overlay">
+<div class="absolute inset-0 bg-vignette"></div>
+<button class="relative group flex flex-col items-center gap-6 cursor-pointer outline-none" id="activate-btn">
+<div class="w-24 h-24 rounded-full border-2 border-primary/40 flex items-center justify-center group-hover:scale-110 group-hover:border-primary transition-all duration-500 animate-pulse">
+<span class="material-symbols-outlined text-4xl text-primary glow-red" data-icon="cyclone">cyclone</span>
+</div>
+<span class="font-headline-lg text-2xl md:text-3xl text-primary glow-red tracking-widest uppercase glitch-effect">ENTER THE RIFT</span>
+<p class="font-label-caps text-[10px] text-on-surface-variant/60 uppercase">Warning: Electromagnetic Interference Expected</p>
+</button>
+</div>
+<!-- Audio Element -->
+<audio id="bg-music" loop=""><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg"/></audio>
+<!-- Hero Background with Gradient Overlays -->
+<div class="fixed inset-0 z-0">
+<img alt="Upside Down Cinematic Landscape" class="w-full h-full object-cover opacity-40 md:opacity-50 filter grayscale-[0.2] contrast-[1.2]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1M5mo9IwQxETwslEe3rS1RMS7qbklkyFvNo9pRyr6sinM0_fLtoP54OAmZE8ZulcmcnbjcKVhcdcpfQtrorzYYvp2MDaUB1hJifF47qiUGtdX-Yr5KHV299EfKukIrnOgAAbXlHjix57XxtuFnCqMiI4ee4XpmwFSKBYeVzYPytcpMP988dVOfuGYCK9N0TNpqvnjWXWvBkyh9W_n6DdvP8G4pwNJAi8Qzs8iAMPkMSMv-kNy1Pz55ugJUOBsahJ4r6pMl3UNHwY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-background/40 via-transparent to-background"></div>
+</div>
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 flex flex-col md:flex-row justify-between items-center px-4 md:px-margin-desktop py-4 bg-background/60 backdrop-blur-xl border-b border-primary/30 shadow-[0_0_15px_rgba(255,25,25,0.4)]">
+<div class="flex items-center gap-3 cursor-pointer active:scale-95 transition-transform text-center md:text-left">
+<span class="material-symbols-outlined text-primary text-2xl md:text-headline-lg-mobile animate-pulse shrink-0" data-icon="cyclone">cyclone</span>
+<h1 class="font-headline-lg text-xl md:text-3xl lg:text-4xl text-primary glow-red leading-tight uppercase">
+                Happy birthday filled with blessings from the Lord Jesus Christ...
+            </h1>
+</div>
+<div class="hidden lg:flex gap-6 items-center">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer" data-icon="settings_input_component">settings_input_component</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="relative z-10 w-full h-screen flex flex-col items-center justify-center px-4 md:px-margin-desktop pt-20">
+<!-- Interactive Countdown Container -->
+<div class="w-full max-w-5xl text-center space-y-8" id="interaction-layer">
+<div class="flex flex-col items-center opacity-0" id="countdown-wrapper">
+<div class="font-headline-lg text-[100px] sm:text-[160px] md:text-[240px] text-primary glow-red countdown-pulse leading-none select-none" id="countdown-display">10</div>
+<p class="font-label-caps text-xs sm:text-label-caps tracking-[0.2em] sm:tracking-[0.3em] text-on-surface-variant mt-4 uppercase">Initializing the Rift</p>
+</div>
+<!-- Birthday Reveal (Hidden initially) -->
+<div class="hidden flex-col items-center space-y-4 md:space-y-6" id="birthday-reveal">
+<div class="rift-divider w-24 md:w-32 mb-4"></div>
+<h2 class="font-headline-lg text-3xl sm:text-5xl md:text-7xl lg:text-8xl text-primary glow-red glitch-effect leading-[1.1] md:leading-tight px-2">
+                    FELIZ ANIVERSÁRIO <br/>
+<span class="flicker block mt-2">RAYSSA CANUTO OLIVEIRA</span>
+</h2>
+<div class="rift-divider w-24 md:w-32 mt-4"></div>
+<div class="flex flex-col sm:flex-row gap-4 mt-8 md:mt-12 w-full sm:w-auto px-8 sm:px-0">
+<button class="bg-primary-container text-on-primary-container px-8 py-3 font-headline-lg text-lg md:text-2xl hover:brightness-125 transition-all active:scale-95" onclick="location.reload()">
+                        14 anos
+                    </button>
+<button class="border border-primary-container text-primary px-8 py-3 font-headline-lg text-lg md:text-2xl hover:bg-primary-container/20 transition-all active:scale-95">
+                        SHARE THE RIFT
+                    </button>
+</div>
+</div>
+</div>
+<!-- Atmospheric Details -->
+<div class="absolute bottom-24 left-4 md:left-margin-desktop font-label-caps text-[10px] md:text-label-caps text-primary/60 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm md:text-base" data-icon="bolt">bolt</span>
+<span>ELECTROMAGNETIC INTERFERENCE DETECTED</span>
+</div>
+</main>
+<!-- Footer Anchor -->
+<footer class="fixed bottom-0 w-full py-6 md:py-8 flex flex-col items-center gap-3 md:gap-4 bg-background/80 dark:bg-surface-container-lowest border-t border-primary/20 z-50 px-4">
+<div class="flex flex-wrap justify-center gap-4 md:gap-8">
+<a class="font-label-caps text-[10px] md:text-label-caps text-on-surface-variant hover:text-primary transition-all duration-500 uppercase" href="#">JESUS</a>
+<a class="font-label-caps text-[10px] md:text-label-caps text-primary hover:glow-sm transition-all duration-500 uppercase" href="#">é o caminha e a vida !!!</a>
+</div>
+<div class="text-primary font-headline-lg text-sm md:text-lg opacity-80">15 / 06 / 2026</div>
+</footer>
+<!-- Logic -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const display = document.getElementById('countdown-display');
+            const wrapper = document.getElementById('countdown-wrapper');
+            const reveal = document.getElementById('birthday-reveal');
+            const overlay = document.getElementById('entrance-overlay');
+            const activateBtn = document.getElementById('activate-btn');
+            const music = document.getElementById('bg-music');
+            
+            music.volume = 0.3;
+
+            activateBtn.addEventListener('click', () => {
+                // Fade out overlay
+                overlay.classList.add('transition-opacity', 'duration-1000', 'opacity-0');
+                setTimeout(() => overlay.remove(), 1000);
+
+                // Start Music
+                music.play().catch(e => console.log("Audio play blocked", e));
+
+                // Start Countdown Sequence
+                wrapper.classList.remove('opacity-0');
+                wrapper.classList.add('transition-opacity', 'duration-1000', 'opacity-100');
+                startCountdown();
+            });
+
+            function startCountdown() {
+                let count = 10;
+                const timer = setInterval(() => {
+                    count--;
+                    
+                    if (count >= 0) {
+                        display.innerText = count;
+                        
+                        // Intensity increases as we get closer to 0
+                        const baseScale = 1;
+                        const scaleInc = (10 - count) * 0.03;
+                        display.style.transform = `scale(${baseScale + scaleInc})`;
+                        
+                        if (count <= 3) {
+                            display.classList.add('flicker');
+                            display.classList.add('text-error');
+                        }
+                    } else {
+                        clearInterval(timer);
+                        
+                        // Final reveal sequence
+                        wrapper.classList.add('transition-opacity', 'duration-500', 'opacity-0');
+                        
+                        setTimeout(() => {
+                            wrapper.classList.add('hidden');
+                            reveal.classList.remove('hidden');
+                            reveal.classList.add('flex', 'animate-pulse');
+                            
+                            // Body flash effect
+                            document.body.classList.add('bg-primary-container/20');
+                            setTimeout(() => {
+                                document.body.classList.remove('bg-primary-container/20');
+                            }, 200);
+                        }, 500);
+                    }
+                }, 1000);
+            }
+        });
+    </script>
+</body></html>
